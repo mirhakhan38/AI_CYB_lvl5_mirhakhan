@@ -1,0 +1,11 @@
+dataset_name,category,data_type,description,source,size_duration,labels
+Unified Host and Network Dataset,Network Traffic,Host/Network Logs,Network and host events from LANL enterprise network,Los Alamos National Lab,90 days,Normal/Attack
+Comprehensive Multi-Source Cyber-Security Events,Network Traffic,Multiple Logs,58 days of de-identified event data from 5 sources,Los Alamos National Lab,58 days,Various
+User-Computer Authentication Associations,Authentication,Auth Logs,708M successful authentication events,Los Alamos National Lab,9 months,Normal
+Canadian Institute for Cybersecurity datasets,Multiple,Various,Various cybersecurity datasets for research,CIC,Multiple,Multiple
+KDD Cup 1999 Data,Intrusion Detection,Network Traffic,Standard set with simulated intrusions,Military Network,N/A,Normal/Attack
+CTU-13 Dataset,Botnet,Network Traffic,"Botnet, Normal and Background traffic",CTU University,N/A,Botnet/Normal
+UNSW-NB15 data set,Intrusion Detection,Network Traffic,9 attack families with 49 features,UNSW,N/A,9 attack types
+Microsoft Malware Classification Challenge,Malware,Binary Files,9 malware families with hashes,Microsoft,N/A,9 families
+Credit Card Fraud,Fraud,Transaction Data,Credit card transactions with fraud labels,European Banks,2 days,Fraud/Legit
+Phishing Websites Data Set,Phishing,URL Features,Features for predicting phishing websites,Academic,N/A,Phishing/Legit
